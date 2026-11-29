@@ -1,8 +1,7 @@
 # 📝 Taller 2: Algoritmos, Pseudocódigo y Diagramas de Flujo
 
 **Asignatura:** Lógica de Programación  
-**Estudiante:** [Tu nombre completo]  
-**Fecha de entrega:** 07/11/2026 *(fecha límite indicada en el taller: 14-11-2026)*  
+**Estudiante:** Karen Lorena Acuña Cifuentes 
 
 ---
 
