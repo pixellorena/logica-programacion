@@ -1,0 +1,89 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+19
+"Dirigirse al baño"
+4
+1
+30
+"Buscar jabon champu y toalla"
+4
+1
+29
+"¿Tiene todos los elementos?"
+5
+1
+14
+TieneElementos
+7
+0
+1
+33
+"¿Tiene todos los elementos? = 1"
+4
+1
+39
+"Conseguir el jabon champu y la toalla"
+13
+4
+1
+37
+"Preparar los elementos para el baño"
+13
+4
+1
+16
+"Abrir la ducha"
+4
+1
+18
+"calentar el agua"
+7
+0
+1
+43
+"¿El agua esta caliente? (Verdadero/Falso)"
+4
+1
+19
+ "No poder bañarse"
+13
+4
+1
+22
+"Mojar todo el cuerpo"
+4
+1
+24
+"Aplicar champu y jabon"
+4
+1
+29
+"Enjuagar con abundante agua"
+4
+1
+17
+"Cerrar la ducha"
+4
+1
+24
+"Secarse con una toalla"
+4
+1
+21
+"Ponerse ropa limpia"
+4
+1
+33
+"Dejar el bano limpio y ordenado"
+4
+1
+23
+"Estoy limpia y aseada"
+13
+1

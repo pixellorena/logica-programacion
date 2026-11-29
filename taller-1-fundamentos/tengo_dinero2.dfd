@@ -1,0 +1,110 @@
+ Dfd (c)
+1
+1
+2
+0
+0
+6
+1
+11
+TengoDinero
+2
+""
+4
+1
+13
+"comprar pan"
+4
+1
+18
+"salir de la casa"
+4
+1
+16
+"caminar 300mts"
+4
+1
+23
+"llegar a la panaderia"
+4
+1
+14
+"pedir el pan"
+4
+1
+20
+"sacar la billetera"
+4
+1
+25
+"¿Tengo Dinero?  (si/no)"
+5
+1
+11
+TengoDinero
+7
+0
+1
+17
+TengoDinero= "si"
+4
+1
+30
+"¿puedo conseguir mas dinero?"
+7
+0
+1
+29
+"puedoconseguirdinero" = "si"
+4
+1
+48
+"no tengo suficiente dinero para comprar el pan"
+4
+1
+22
+"me regreso a la casa"
+13
+4
+1
+20
+"voy por mas dinero"
+4
+1
+24
+"regreso a la panaderia"
+4
+1
+16
+"¿tengo dinero?"
+5
+1
+11
+TengoDinero
+13
+13
+4
+1
+14
+"pagar el pan"
+4
+1
+16
+"recibir el pan"
+4
+1
+22
+"salir de la panaeria"
+4
+1
+34
+"caminar 300mts de regreso a casa"
+13
+1
+2
+1
+11
+TengoDinero
+0
+0
+3
