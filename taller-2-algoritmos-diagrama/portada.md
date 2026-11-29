@@ -16,11 +16,11 @@ Este directorio reúne las soluciones a los 15 ejercicios del **Taller de Lógic
 ### 🟢 Nivel Básico
 | # | Ejercicio | Archivo | Diagrama |
 | :- | :--- | :--- | :--- |
-| 1 | Cálculo de Promedio | [`ej01_promedio.md`](./ejercicios/basico/ej01_promedio.md) | [`ej01_promedio.png`](./diagramas/ej01_promedio.png) |
-| 2 | Área de un Rectángulo | [`ej02_rectangulo.md`](./ejercicios/basico/ej02_rectangulo.md) | [`ej02_rectangulo.png`](./diagramas/ej02_rectangulo.png) |
-| 3 | Positivo, Negativo o Cero | [`ej03_positivo_negativo.md`](./ejercicios/basico/ej03_positivo_negativo.md) | [`ej03_positivo_negativo.png`](./diagramas/ej03_positivo_negativo.png) |
-| 4 | Calculadora Básica | [`ej04_calculadora.md`](./ejercicios/basico/ej04_calculadora.md) | [`ej04_calculadora.png`](./diagramas/ej04_calculadora.png) |
-| 5 | Conversión de Temperatura | [`ej05_temperatura.md`](./ejercicios/basico/ej05_temperatura.md) | [`ej05_temperatura.png`](./diagramas/ej05_temperatura.png) |
+| 1 | Cálculo de Promedio | [`ej01_promedio.md`](./ejercicios/basico/ej01_promedio.psc) | [`ej01_promedio.png`](./diagramas/ej01_promedio.png) |
+| 2 | Área de un Rectángulo | [`ej02_rectangulo.md`](./ejercicios/basico/ej02_rectangulo.psc) | [`ej02_rectangulo.png`](./diagramas/ej02_rectangulo.png) |
+| 3 | Positivo, Negativo o Cero | [`ej03_positivo_negativo.md`](./ejercicios/basico/ej03_positivo_negativo.psc) | [`ej03_positivo_negativo.png`](./diagramas/ej03_positivo_negativo.png) |
+| 4 | Calculadora Básica | [`ej04_calculadora.md`](./ejercicios/basico/ej04_calculadora.psc) | [`ej04_calculadora.png`](./diagramas/ej04_calculadora.png) |
+| 5 | Conversión de Temperatura | [`ej05_temperatura.md`](./ejercicios/basico/ej05_temperatura.psc) | [`ej05_temperatura.png`](./diagramas/ej05_temperatura.png) |
 
 ### 🟡 Nivel Intermedio
 | # | Ejercicio | Archivo | Diagrama |
